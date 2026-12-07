@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#171717" />
+    <meta name="description" content="Gestão administrativa da Poukas Team Jiu-Jitsu e MMA." />
+    <title>Poukas Team | Gestão</title>
+    <link rel="icon" type="image/png" href="assets/poukas-logo-original.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="firebase-config.js"></script>
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <section id="auth-view" class="auth-layout" aria-labelledby="login-title">
+      <div class="auth-brand-panel">
+        <a class="wordmark" href="#" aria-label="Poukas Team, início">
+          <img class="brand-mark-image" src="assets/poukas-logo-original.png" alt="" />
+          <span>POUKAS <b>TEAM</b></span>
+        </a>
+        <div class="brand-copy">
+          <p class="eyebrow">JIU-JITSU <span>·</span> MMA</p>
+          <h1>Treino forte.<br />Gestão no eixo.</h1>
+          <p>O espaço de trabalho da equipe Poukas.</p>
+        </div>
+        <div class="brand-foot"><span class="status-dot"></span> ACESSO DA EQUIPE</div>
+      </div>
+      <div class="auth-form-panel">
+        <form id="login-form" class="login-form">
+          <img class="login-logo" src="assets/poukas-logo-original.png" alt="Poukas Team, Jiu-Jitsu e MMA" />
+          <p class="eyebrow form-eyebrow">ÁREA ADMINISTRATIVA</p>
+          <h2 id="login-title">Entrar na gestão</h2>
+          <p class="form-intro">Use o usuário e a senha da sua conta da equipe.</p>
+          <label for="username">E-mail</label>
+          <input id="username" name="username" type="email" autocomplete="username" placeholder="voce@exemplo.com" required />
+          <label for="password">Senha</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Sua senha" required />
+          <p id="auth-error" class="notice notice-error" role="alert" hidden></p>
+          <p id="auth-info" class="notice notice-info" role="status" hidden></p>
+          <button id="login-button" class="button button-primary login-button" type="submit">
+            <span>Entrar</span><span aria-hidden="true">↗</span>
+          </button>
+          <button id="forgot-password-button" class="text-button" type="button">Esqueci minha senha</button>
+          <button id="demo-button" class="button button-secondary demo-button" type="button" hidden>
+            <span>Ver demonstração sem login</span><span aria-hidden="true">↗</span>
+          </button>
+          <p class="privacy-note">Acesso restrito a usuários autorizados.</p>
+        </form>
+        <form id="reset-password-form" class="login-form" hidden>
+          <p class="eyebrow form-eyebrow">RECUPERAÇÃO DE ACESSO</p>
+          <h2>Redefinir senha</h2>
+          <p class="form-intro">Informe o e-mail da sua conta para receber um link de recuperação.</p>
+          <label for="recovery-email">E-mail da conta</label>
+          <input id="recovery-email" name="email" type="email" autocomplete="email" placeholder="voce@exemplo.com" required />
+          <p id="recovery-feedback" class="notice notice-info" role="status" hidden></p>
+          <button id="recovery-submit" class="button button-primary login-button" type="submit"><span>Enviar link</span><span aria-hidden="true">↗</span></button>
+          <button id="back-to-login-button" class="text-button" type="button">Voltar para o login</button>
+        </form>
+        <form id="new-password-form" class="login-form" hidden>
+          <p class="eyebrow form-eyebrow">RECUPERAÇÃO DE ACESSO</p>
+          <h2>Crie uma nova senha</h2>
+          <label for="new-password">Nova senha</label>
+          <input id="new-password" name="password" type="password" autocomplete="new-password" minlength="6" required />
+          <p id="new-password-feedback" class="notice notice-info" role="status" hidden></p>
+          <button class="button button-primary login-button" type="submit"><span>Salvar nova senha</span><span aria-hidden="true">↗</span></button>
+        </form>
+        <footer class="auth-footer">POUKAS TEAM <span>·</span> SISTEMA DE GESTÃO</footer>
+      </div>
+    </section>
+
+    <div id="app-view" class="app-shell" hidden>
+      <aside id="student-counter" class="student-counter" aria-live="polite">
+        <span>ALUNOS CADASTRADOS</span>
+        <strong id="fixed-student-count">0</strong>
+      </aside>
+      <aside class="sidebar">
+        <a class="wordmark sidebar-wordmark" href="#" aria-label="Poukas Team">
+          <img class="brand-mark-image brand-mark-image-light" src="assets/poukas-logo-original.png" alt="" />
+          <span>POUKAS <b>TEAM</b></span>
+        </a>
+        <p class="nav-caption">ESPAÇO DA ACADEMIA</p>
+        <nav class="primary-nav" aria-label="Navegação principal">
+          <a class="nav-item nav-item-active" href="#inicio" data-page="dashboard" aria-current="page"><span class="nav-icon" aria-hidden="true">⌂</span> Visão geral</a>
+          <a class="nav-item" href="#alunos" data-page="students"><span class="nav-icon" aria-hidden="true">◉</span> Alunos</a>
+          <a class="nav-item" href="#modalidades" data-page="modalities"><span class="nav-icon" aria-hidden="true">◈</span> Modalidades</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <span class="secure-label"><span class="status-dot"></span> <span id="connection-label">CONEXÃO SEGURA</span></span>
+          <span class="sidebar-version">POUKAS TEAM · GESTÃO</span>
+        </div>
+      </aside>
+
+      <main class="main-panel" id="inicio">
+        <div id="demo-banner" class="demo-banner" role="status" hidden>
+          <span class="demo-banner-label">MODO DEMONSTRAÇÃO</span>
+          <span>Dados fictícios. Nenhuma informação é consultada ou salva.</span>
+          <button id="exit-demo-button" type="button">Sair da demonstração</button>
+        </div>
+        <header class="topbar">
+          <div>
+            <p class="eyebrow topbar-eyebrow">POUKAS TEAM / ADMINISTRAÇÃO</p>
+            <h1 id="page-title">Visão geral</h1>
+          </div>
+          <div class="account-area">
+            <div class="account-copy"><span id="user-name">Mestre</span><small id="user-role">Administrador</small></div>
+            <span class="avatar" id="user-avatar" aria-hidden="true">P</span>
+            <button id="sign-out-button" class="icon-button" type="button" title="Sair" aria-label="Sair da conta">↗</button>
+          </div>
+        </header>
+        <section id="dashboard-section" class="page-view">
+          <div class="dashboard-heading">
+            <div><p class="eyebrow">RESUMO DA ACADEMIA</p><h2>Painel financeiro</h2></div>
+            <span class="dashboard-period">TODOS OS PERÍODOS</span>
+          </div>
+          <section class="dashboard-grid" aria-label="Indicadores da academia">
+            <article class="dashboard-card"><span class="stat-kicker">PESSOAS CADASTRADAS</span><strong id="total-people-count">0</strong><small id="active-people-count">0 ativos</small></article>
+            <article class="dashboard-card"><span class="stat-kicker">RECEITA MENSAL</span><strong id="monthly-revenue-count">R$ 0,00</strong><small>Mensalidades cadastradas</small></article>
+            <article class="dashboard-card"><span class="stat-kicker">PENDÊNCIAS</span><strong id="pending-invoices-count">R$ 0,00</strong><small id="pending-invoices-label">0 mensalidades</small></article>
+            <article class="dashboard-card"><span class="stat-kicker">RECEBIDO</span><strong id="paid-invoices-count">R$ 0,00</strong><small id="paid-invoices-label">0 pagamentos confirmados</small></article>
+          </section>
+          <section class="dashboard-charts">
+            <article class="chart-card">
+              <div class="chart-heading"><div><span class="stat-kicker">DISTRIBUIÇÃO</span><h3>Alunos por modalidade</h3></div></div>
+              <div class="chart-content"><div id="modality-pie-chart" class="pie-chart"></div><div id="modality-chart-legend" class="chart-legend"></div></div>
+            </article>
+            <article class="chart-card">
+              <div class="chart-heading"><div><span class="stat-kicker">STATUS DAS COBRANÇAS</span><h3>Pagamentos</h3></div></div>
+              <div class="chart-content"><div id="payment-pie-chart" class="pie-chart payment-pie-chart"></div><div id="payment-chart-legend" class="chart-legend"></div></div>
+            </article>
+          </section>
+        </section>
+        <section id="students-section" class="page-view students-view" aria-labelledby="students-title" hidden>
+          <div class="students-heading">
+            <div>
+              <p class="eyebrow">CADASTROS DA ACADEMIA</p>
+              <h2 id="students-title">Alunos</h2>
+              <p>Consulte a situação das mensalidades e prepare cobranças individuais.</p>
+            </div>
+            <div class="students-heading-actions">
+              <button id="add-student-button" class="button button-primary add-student-button" type="button">+ Adicionar aluno</button>
+              <button id="copy-registration-link" class="button button-secondary add-student-button" type="button">Copiar link de cadastro</button>
+              <button id="refresh-students" class="icon-button refresh-button" type="button" title="Atualizar alunos" aria-label="Atualizar alunos">↻</button>
+            </div>
+          </div>
+          <form id="student-form" class="student-form" hidden>
+            <div class="student-form-heading"><div><p class="eyebrow">NOVO CADASTRO</p><h3>Adicionar aluno</h3></div><button id="cancel-student-form" class="icon-button" type="button" aria-label="Fechar formulário">×</button></div>
+            <div class="student-form-grid">
+              <label class="form-field form-field-wide" for="student-name-input">Nome completo<input id="student-name-input" name="full_name" type="text" autocomplete="name" required maxlength="120" placeholder="Nome do aluno" /></label>
+              <label class="form-field" for="student-phone-input">Telefone com DDD<input id="student-phone-input" name="phone" type="tel" autocomplete="tel" required placeholder="(11) 94359-6607" /></label>
+              <label class="form-field" for="student-due-day">Dia de vencimento<input id="student-due-day" name="due_day" type="number" min="1" max="31" value="10" required /></label>
+              <fieldset class="modality-options">
+                <legend>Modalidades</legend>
+                <label><input type="checkbox" name="student_modalities" value="jiu-adulto-masc" /> Jiu-jitsu adulto masculino <span>R$ 120/mês</span></label>
+                <label><input type="checkbox" name="student_modalities" value="jiu-adulto-fem" /> Jiu-jitsu adulto feminino <span>R$ 90/mês</span></label>
+                <label><input type="checkbox" name="student_modalities" value="jiu-infantil" /> Jiu-jitsu infantil <span>R$ 90/mês</span></label>
+                <label><input type="checkbox" name="student_modalities" value="mma" /> MMA <span>R$ 90/mês</span></label>
+                <label><input type="checkbox" name="student_modalities" value="jiu-mma" /> Jiu-jitsu + MMA <span>R$ 180/mês</span></label>
+              </fieldset>
+            </div>
+            <div class="student-form-footer"><span id="student-price-preview">Selecione uma modalidade</span><button class="button button-primary" type="submit">Salvar aluno</button></div>
+            <p id="student-form-feedback" class="form-feedback" role="status" hidden></p>
+          </form>
+          <div class="students-toolbar">
+            <label class="search-field" for="student-search"><span aria-hidden="true">⌕</span><input id="student-search" type="search" placeholder="Buscar aluno pelo nome ou telefone" autocomplete="off" /></label>
+            <span id="student-count" class="student-count"></span>
+          </div>
+          <p id="students-feedback" class="students-feedback" role="status" aria-live="polite">Carregando alunos...</p>
+          <div id="students-table-wrap" class="students-table-wrap" hidden>
+            <table class="students-table">
+              <thead><tr><th scope="col">Aluno</th><th scope="col">Telefone</th><th scope="col">Situação</th><th scope="col">Modalidades</th><th scope="col">Mensalidade</th><th scope="col">Selecionar cobrança</th></tr></thead>
+              <tbody id="students-table-body"></tbody>
+            </table>
+          </div>
+          <p id="whatsapp-disclaimer" class="whatsapp-disclaimer">O WhatsApp abrirá com a mensagem preenchida. Nada será enviado pelo sistema; revise e envie manualmente no WhatsApp.</p>
+        </section>
+
+        <section id="modalities-section" class="page-view modalities-view" aria-labelledby="modalities-title" hidden>
+          <div class="students-heading">
+            <div><p class="eyebrow">TREINOS DA ACADEMIA</p><h2 id="modalities-title">Modalidades</h2><p>Planos mensais da academia.</p></div>
+            <button id="add-modality-button" class="button button-primary add-student-button" type="button">+ Adicionar modalidade</button>
+          </div>
+          <form id="modality-form" class="student-form" hidden>
+            <div class="student-form-heading"><div><p class="eyebrow">NOVA MODALIDADE</p><h3>Adicionar modalidade</h3></div><button id="cancel-modality-form" class="icon-button" type="button" aria-label="Fechar formulário">×</button></div>
+            <div class="student-form-grid">
+              <label class="form-field form-field-wide" for="modality-name-input">Nome da modalidade<input id="modality-name-input" name="name" type="text" maxlength="60" required placeholder="Ex.: Natação" /></label>
+              <label class="form-field" for="modality-price-input">Valor mensal<input id="modality-price-input" name="monthlyAmount" type="number" min="0" step="0.01" required placeholder="120,00" /></label>
+            </div>
+            <div class="student-form-footer"><span id="modality-form-feedback">Informe o nome e o valor mensal.</span><button class="button button-primary" type="submit">Salvar modalidade</button></div>
+          </form>
+          <div id="modalities-list" class="modalities-list"></div>
+          <p class="demo-module-note">As alterações são salvas no Firebase e ficam disponíveis no cadastro público.</p>
+        </section>
+      </main>
+    </div>
+    <section id="public-registration-view" class="auth-layout" hidden>
+      <div class="auth-brand-panel">
+        <div class="wordmark"><img class="brand-mark-image" src="assets/poukas-logo-original.png" alt="" /><span>POUKAS <b>TEAM</b></span></div>
+        <div class="brand-copy"><p class="eyebrow">JIU-JITSU · MMA · INFANTIL</p><h1>Venha treinar<br />com a gente.</h1><p>Preencha seus dados para solicitar o cadastro.</p></div>
+      </div>
+      <div class="auth-form-panel">
+        <form id="public-registration-form" class="login-form">
+          <img class="login-logo" src="assets/poukas-logo-original.png" alt="Poukas Team" />
+          <p class="eyebrow form-eyebrow">CADASTRO DE ALUNO</p>
+          <h2 id="public-registration-title">Complete seu cadastro</h2>
+          <label for="public-name">Nome ou apelido</label>
+          <input id="public-name" name="full_name" type="text" maxlength="120" required placeholder="Seu nome" />
+          <label for="public-phone">Telefone com DDD</label>
+          <input id="public-phone" name="phone" type="tel" autocomplete="tel" required placeholder="(11) 99999-9999" />
+          <label for="public-due-day">Dia de pagamento</label>
+          <input id="public-due-day" name="due_day" type="number" min="1" max="31" required placeholder="Ex.: 10" />
+          <fieldset class="modality-options" id="public-modality-options"><legend>Modalidades</legend></fieldset>
+          <p id="public-registration-feedback" class="notice notice-info" role="status" hidden></p>
+          <button id="public-registration-button" class="button button-primary login-button" type="submit"><span>Enviar cadastro</span><span aria-hidden="true">↗</span></button>
+        </form>
+      </div>
+    </section>
+  </body>
+</html>

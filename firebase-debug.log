@@ -1,0 +1,553 @@
+[debug] [2026-12-07T12:21:27.962Z] ----------------------------------------------------------------------
+[debug] [2026-12-07T12:21:27.967Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\48561344857\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js projects:list --json
+[debug] [2026-12-07T12:21:27.967Z] CLI Version:   15.38.1
+[debug] [2026-12-07T12:21:27.968Z] Platform:      win32
+[debug] [2026-12-07T12:21:27.968Z] Node Version:  v24.15.0
+[debug] [2026-12-07T12:21:27.968Z] Detected Agent: codex_cli
+[debug] [2026-12-07T12:21:27.968Z] Time:          Mon Dec 07 2026 09:21:27 GMT-0300 (Horário Padrão de Brasília)
+[debug] [2026-12-07T12:21:27.968Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-07T12:21:28.108Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-07T12:21:28.109Z] > authorizing via signed-in user (lucas.filhotar@gmail.com)
+[debug] [2026-12-07T12:21:28.119Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:21:28.119Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:21:28.120Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2026-12-07T12:21:29.284Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-12-07T12:21:29.285Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] ┌──────────────────────┬───────────────────────────┬────────────────┬──────────────────────┐
+│ Project Display Name │ Project ID                │ Project Number │ Resource Location ID │
+├──────────────────────┼───────────────────────────┼────────────────┼──────────────────────┤
+│ bele                 │ bele-bfc1f                │ 471153425881   │ [Not specified]      │
+├──────────────────────┼───────────────────────────┼────────────────┼──────────────────────┤
+│ Blasphemyfit         │ blasphemyfit              │ 1008052502646  │ [Not specified]      │
+├──────────────────────┼───────────────────────────┼────────────────┼──────────────────────┤
+│ Clinica Veterinaria  │ clinica-veterinaria-3c92c │ 942216663046   │ [Not specified]      │
+├──────────────────────┼───────────────────────────┼────────────────┼──────────────────────┤
+│ Old Guard            │ old-guard-7ac2e           │ 629408030865   │ [Not specified]      │
+├──────────────────────┼───────────────────────────┼────────────────┼──────────────────────┤
+│ poukas               │ poukas-7b6fd              │ 714563034020   │ [Not specified]      │
+├──────────────────────┼───────────────────────────┼────────────────┼──────────────────────┤
+│ qualquer dois        │ qualquer-dois             │ 85117031905    │ [Not specified]      │
+├──────────────────────┼───────────────────────────┼────────────────┼──────────────────────┤
+│ VYBE                 │ vybe-3b490                │ 526952036376   │ [Not specified]      │
+└──────────────────────┴───────────────────────────┴────────────────┴──────────────────────┘
+[info] 
+[info] 7 project(s) total.
+[debug] [2026-12-07T12:22:37.308Z] ----------------------------------------------------------------------
+[debug] [2026-12-07T12:22:37.313Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\48561344857\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js apps:list --project poukas-7b6fd --json
+[debug] [2026-12-07T12:22:37.314Z] CLI Version:   15.38.1
+[debug] [2026-12-07T12:22:37.314Z] Platform:      win32
+[debug] [2026-12-07T12:22:37.314Z] Node Version:  v24.15.0
+[debug] [2026-12-07T12:22:37.314Z] Detected Agent: codex_cli
+[debug] [2026-12-07T12:22:37.314Z] Time:          Mon Dec 07 2026 09:22:37 GMT-0300 (Horário Padrão de Brasília)
+[debug] [2026-12-07T12:22:37.314Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-07T12:22:37.472Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-07T12:22:37.472Z] > authorizing via signed-in user (lucas.filhotar@gmail.com)
+[debug] [2026-12-07T12:22:37.483Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:22:37.483Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:22:37.484Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/poukas-7b6fd:searchApps pageSize=100
+[debug] [2026-12-07T12:22:38.034Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/poukas-7b6fd:searchApps 200
+[debug] [2026-12-07T12:22:38.034Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/poukas-7b6fd:searchApps {}
+[info] No apps found.
+[debug] [2026-12-07T12:22:38.109Z] ----------------------------------------------------------------------
+[debug] [2026-12-07T12:22:38.114Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\48561344857\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js hosting:sites:list --project poukas-7b6fd --json
+[debug] [2026-12-07T12:22:38.115Z] CLI Version:   15.38.1
+[debug] [2026-12-07T12:22:38.115Z] Platform:      win32
+[debug] [2026-12-07T12:22:38.115Z] Node Version:  v24.15.0
+[debug] [2026-12-07T12:22:38.115Z] Detected Agent: codex_cli
+[debug] [2026-12-07T12:22:38.115Z] Time:          Mon Dec 07 2026 09:22:38 GMT-0300 (Horário Padrão de Brasília)
+[debug] [2026-12-07T12:22:38.115Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-07T12:22:38.280Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-07T12:22:38.281Z] > authorizing via signed-in user (lucas.filhotar@gmail.com)
+[debug] [2026-12-07T12:22:38.281Z] [iam] checking project poukas-7b6fd for permissions ["firebase.projects.get","firebasehosting.sites.get"]
+[debug] [2026-12-07T12:22:38.295Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:22:38.296Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:22:38.298Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions [none]
+[debug] [2026-12-07T12:22:38.298Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions  x-goog-user-project=poukas-7b6fd
+[debug] [2026-12-07T12:22:38.298Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.get"]}
+[debug] [2026-12-07T12:22:39.471Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions 200
+[debug] [2026-12-07T12:22:39.471Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.get"]}
+[debug] [2026-12-07T12:22:39.473Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:22:39.473Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:22:39.473Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/poukas-7b6fd/services/firebasehosting.googleapis.com [none]
+[debug] [2026-12-07T12:22:39.473Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/poukas-7b6fd/services/firebasehosting.googleapis.com  x-goog-user-project=poukas-7b6fd
+[debug] [2026-12-07T12:22:40.847Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/poukas-7b6fd/services/firebasehosting.googleapis.com 200
+[debug] [2026-12-07T12:22:40.847Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/poukas-7b6fd/services/firebasehosting.googleapis.com [omitted]
+[debug] [2026-12-07T12:22:40.862Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:22:40.862Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:22:40.862Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/poukas-7b6fd/sites pageToken=&pageSize=10
+[debug] [2026-12-07T12:22:42.659Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/poukas-7b6fd/sites 200
+[debug] [2026-12-07T12:22:42.659Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/poukas-7b6fd/sites {"sites":[{"name":"projects/poukas-7b6fd/sites/poukas-7b6fd","defaultUrl":"https://poukas-7b6fd.web.app","type":"DEFAULT_SITE"}]}
+[info] 
+[info] Sites for project poukas-7b6fd
+[info] 
+[info] ┌──────────────┬──────────────────────────────┬─────────────────┐
+│ Site ID      │ Default URL                  │ App ID (if set) │
+├──────────────┼──────────────────────────────┼─────────────────┤
+│ poukas-7b6fd │ https://poukas-7b6fd.web.app │ --              │
+└──────────────┴──────────────────────────────┴─────────────────┘
+[debug] [2026-12-07T12:22:36.572Z] ----------------------------------------------------------------------
+[debug] [2026-12-07T12:22:36.578Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\48561344857\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js firestore:databases:list --project poukas-7b6fd --json
+[debug] [2026-12-07T12:22:36.579Z] CLI Version:   15.38.1
+[debug] [2026-12-07T12:22:36.579Z] Platform:      win32
+[debug] [2026-12-07T12:22:36.579Z] Node Version:  v24.15.0
+[debug] [2026-12-07T12:22:36.579Z] Detected Agent: codex_cli
+[debug] [2026-12-07T12:22:36.579Z] Time:          Mon Dec 07 2026 09:22:36 GMT-0300 (Horário Padrão de Brasília)
+[debug] [2026-12-07T12:22:36.579Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-07T12:22:42.728Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-07T12:22:42.728Z] > authorizing via signed-in user (lucas.filhotar@gmail.com)
+[debug] [2026-12-07T12:22:42.728Z] [iam] checking project poukas-7b6fd for permissions ["datastore.databases.list","firebase.projects.get"]
+[debug] [2026-12-07T12:22:42.737Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:22:42.737Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:22:42.737Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions [none]
+[debug] [2026-12-07T12:22:42.737Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions  x-goog-user-project=poukas-7b6fd
+[debug] [2026-12-07T12:22:42.737Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions {"permissions":["datastore.databases.list","firebase.projects.get"]}
+[debug] [2026-12-07T12:22:43.632Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions 200
+[debug] [2026-12-07T12:22:43.632Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions {"permissions":["datastore.databases.list","firebase.projects.get"]}
+[debug] [2026-12-07T12:22:43.632Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:22:43.632Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:22:43.632Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/poukas-7b6fd/databases [none]
+[debug] [2026-12-07T12:22:44.248Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/poukas-7b6fd/databases 403
+[debug] [2026-12-07T12:22:44.248Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/poukas-7b6fd/databases {"error":{"code":403,"message":"Cloud Firestore API has not been used in project poukas-7b6fd before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=poukas-7b6fd then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.","status":"PERMISSION_DENIED","details":[{"@type":"type.googleapis.com/google.rpc.ErrorInfo","reason":"SERVICE_DISABLED","domain":"googleapis.com","metadata":{"serviceTitle":"Cloud Firestore API","service":"firestore.googleapis.com","consumer":"projects/poukas-7b6fd","containerInfo":"poukas-7b6fd","activationUrl":"https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=poukas-7b6fd"}},{"@type":"type.googleapis.com/google.rpc.LocalizedMessage","locale":"en-US","message":"Cloud Firestore API has not been used in project poukas-7b6fd before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=poukas-7b6fd then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."},{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Google developers console API activation","url":"https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=poukas-7b6fd"}]}]}}
+[error] 
+[error] Error: Request to https://firestore.googleapis.com/v1/projects/poukas-7b6fd/databases had HTTP Error: 403, Cloud Firestore API has not been used in project poukas-7b6fd before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=poukas-7b6fd then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.
+[debug] [2026-12-07T12:22:44.413Z] Error Context: {
+  "body": {
+    "error": {
+      "code": 403,
+      "message": "Cloud Firestore API has not been used in project poukas-7b6fd before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=poukas-7b6fd then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+      "status": "PERMISSION_DENIED",
+      "details": [
+        {
+          "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+          "reason": "SERVICE_DISABLED",
+          "domain": "googleapis.com",
+          "metadata": {
+            "serviceTitle": "Cloud Firestore API",
+            "service": "firestore.googleapis.com",
+            "consumer": "projects/poukas-7b6fd",
+            "containerInfo": "poukas-7b6fd",
+            "activationUrl": "https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=poukas-7b6fd"
+          }
+        },
+        {
+          "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+          "locale": "en-US",
+          "message": "Cloud Firestore API has not been used in project poukas-7b6fd before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=poukas-7b6fd then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+        },
+        {
+          "@type": "type.googleapis.com/google.rpc.Help",
+          "links": [
+            {
+              "description": "Google developers console API activation",
+              "url": "https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=poukas-7b6fd"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "response": {
+    "statusCode": 403
+  }
+}
+[debug] [2026-12-07T12:23:16.580Z] ----------------------------------------------------------------------
+[debug] [2026-12-07T12:23:16.585Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\48561344857\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js apps:create WEB Poukas Team --project poukas-7b6fd --json
+[debug] [2026-12-07T12:23:16.585Z] CLI Version:   15.38.1
+[debug] [2026-12-07T12:23:16.585Z] Platform:      win32
+[debug] [2026-12-07T12:23:16.585Z] Node Version:  v24.15.0
+[debug] [2026-12-07T12:23:16.585Z] Detected Agent: codex_cli
+[debug] [2026-12-07T12:23:16.585Z] Time:          Mon Dec 07 2026 09:23:16 GMT-0300 (Horário Padrão de Brasília)
+[debug] [2026-12-07T12:23:16.585Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-07T12:23:16.733Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-07T12:23:16.733Z] > authorizing via signed-in user (lucas.filhotar@gmail.com)
+[info] Create your WEB app in project poukas-7b6fd:
+[debug] [2026-12-07T12:23:16.742Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:23:16.742Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:23:16.743Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/poukas-7b6fd [none]
+[debug] [2026-12-07T12:23:17.195Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/poukas-7b6fd 200
+[debug] [2026-12-07T12:23:17.195Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/poukas-7b6fd {"projectId":"poukas-7b6fd","projectNumber":"714563034020","displayName":"poukas","name":"projects/poukas-7b6fd","resources":{"hostingSite":"poukas-7b6fd"},"state":"ACTIVE","labels":{"firebase":"enabled"},"etag":"1_bc0ca1b5-fd53-4496-939c-72c7c6cbd0f1"}
+[info] Firebase Hosting site is present: poukas-7b6fd.
+[debug] [2026-12-07T12:23:17.196Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:23:17.196Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:23:17.197Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1beta1/projects/poukas-7b6fd/webApps [none]
+[debug] [2026-12-07T12:23:17.197Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1beta1/projects/poukas-7b6fd/webApps {"displayName":"Poukas Team"}
+[debug] [2026-12-07T12:23:18.659Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1beta1/projects/poukas-7b6fd/webApps 200
+[debug] [2026-12-07T12:23:18.659Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1beta1/projects/poukas-7b6fd/webApps {"name":"operations/workflows/ZWEyMTA0YjctYzY1OC00N2UwLTkxODUtYTMyZjI4MDFlODcw"}
+[debug] [2026-12-07T12:23:18.660Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:23:18.660Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:23:18.660Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/operations/workflows/ZWEyMTA0YjctYzY1OC00N2UwLTkxODUtYTMyZjI4MDFlODcw [none]
+[debug] [2026-12-07T12:23:19.262Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/operations/workflows/ZWEyMTA0YjctYzY1OC00N2UwLTkxODUtYTMyZjI4MDFlODcw 200
+[debug] [2026-12-07T12:23:19.262Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/operations/workflows/ZWEyMTA0YjctYzY1OC00N2UwLTkxODUtYTMyZjI4MDFlODcw {"name":"operations/workflows/ZWEyMTA0YjctYzY1OC00N2UwLTkxODUtYTMyZjI4MDFlODcw"}
+[debug] [2026-12-07T12:23:19.775Z] [Create Web app Poller] Retrying task index 0
+[debug] [2026-12-07T12:23:19.775Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:23:19.775Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:23:19.775Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/operations/workflows/ZWEyMTA0YjctYzY1OC00N2UwLTkxODUtYTMyZjI4MDFlODcw [none]
+[debug] [2026-12-07T12:23:20.374Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/operations/workflows/ZWEyMTA0YjctYzY1OC00N2UwLTkxODUtYTMyZjI4MDFlODcw 200
+[debug] [2026-12-07T12:23:20.374Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/operations/workflows/ZWEyMTA0YjctYzY1OC00N2UwLTkxODUtYTMyZjI4MDFlODcw {"name":"operations/workflows/ZWEyMTA0YjctYzY1OC00N2UwLTkxODUtYTMyZjI4MDFlODcw"}
+[debug] [2026-12-07T12:23:21.375Z] [Create Web app Poller] Retrying task index 0
+[debug] [2026-12-07T12:23:21.375Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:23:21.375Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:23:21.375Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/operations/workflows/ZWEyMTA0YjctYzY1OC00N2UwLTkxODUtYTMyZjI4MDFlODcw [none]
+[debug] [2026-12-07T12:23:21.935Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/operations/workflows/ZWEyMTA0YjctYzY1OC00N2UwLTkxODUtYTMyZjI4MDFlODcw 200
+[debug] [2026-12-07T12:23:21.935Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/operations/workflows/ZWEyMTA0YjctYzY1OC00N2UwLTkxODUtYTMyZjI4MDFlODcw {"name":"operations/workflows/ZWEyMTA0YjctYzY1OC00N2UwLTkxODUtYTMyZjI4MDFlODcw","done":true,"response":{"@type":"type.googleapis.com/google.firebase.service.v1beta1.WebApp","name":"projects/poukas-7b6fd/webApps/1:714563034020:web:c0dbb5829424747d8dbf31","appId":"1:714563034020:web:c0dbb5829424747d8dbf31","displayName":"Poukas Team","projectId":"poukas-7b6fd","webId":"NWFmMzI3MWMtYmY5NC00YTFhLWFkZTktMjAzNGUyMTdkYjdk","apiKeyId":"52d7d9a4-ad54-4b95-a73e-78cd3e48d88c","state":"ACTIVE","expireTime":"1970-01-01T00:00:00Z","etag":"1_40aab579-c6be-4e09-9eb7-2511b0032fbd"}}
+[info] 
+[info] 🎉🎉🎉 Your Firebase WEB App is ready! 🎉🎉🎉
+[info] 
+[info] App information:
+[info]   - App ID: 1:714563034020:web:c0dbb5829424747d8dbf31
+[info]   - Display name: Poukas Team
+[info] 
+[info] You can run this command to print out your new app's Google Services config:
+[info]   firebase apps:sdkconfig WEB 1:714563034020:web:c0dbb5829424747d8dbf31
+[debug] [2026-12-07T12:25:05.136Z] ----------------------------------------------------------------------
+[debug] [2026-12-07T12:25:05.142Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\48561344857\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js apps:sdkconfig WEB 1:714563034020:web:c0dbb5829424747d8dbf31 --project poukas-7b6fd --json
+[debug] [2026-12-07T12:25:05.142Z] CLI Version:   15.38.1
+[debug] [2026-12-07T12:25:05.142Z] Platform:      win32
+[debug] [2026-12-07T12:25:05.142Z] Node Version:  v24.15.0
+[debug] [2026-12-07T12:25:05.142Z] Detected Agent: codex_cli
+[debug] [2026-12-07T12:25:05.142Z] Time:          Mon Dec 07 2026 09:25:05 GMT-0300 (Horário Padrão de Brasília)
+[debug] [2026-12-07T12:25:05.142Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-07T12:25:05.284Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-07T12:25:05.285Z] > authorizing via signed-in user (lucas.filhotar@gmail.com)
+[debug] [2026-12-07T12:25:05.295Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:25:05.295Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:25:05.296Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/-/webApps/1:714563034020:web:c0dbb5829424747d8dbf31/config [none]
+[debug] [2026-12-07T12:25:06.208Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/-/webApps/1:714563034020:web:c0dbb5829424747d8dbf31/config 200
+[debug] [2026-12-07T12:25:06.208Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/-/webApps/1:714563034020:web:c0dbb5829424747d8dbf31/config {"projectId":"poukas-7b6fd","appId":"1:714563034020:web:c0dbb5829424747d8dbf31","storageBucket":"poukas-7b6fd.firebasestorage.app","apiKey":"AIzaSyAXsOhQAt3i3nYGnQnrnYv-dpNeG-7x-IQ","authDomain":"poukas-7b6fd.firebaseapp.com","messagingSenderId":"714563034020","measurementId":"G-65XXHMMZRX","projectNumber":"714563034020","version":"2"}
+[info] {
+  "projectId": "poukas-7b6fd",
+  "appId": "1:714563034020:web:c0dbb5829424747d8dbf31",
+  "storageBucket": "poukas-7b6fd.firebasestorage.app",
+  "apiKey": "AIzaSyAXsOhQAt3i3nYGnQnrnYv-dpNeG-7x-IQ",
+  "authDomain": "poukas-7b6fd.firebaseapp.com",
+  "messagingSenderId": "714563034020",
+  "measurementId": "G-65XXHMMZRX",
+  "projectNumber": "714563034020",
+  "version": "2"
+}
+[debug] [2026-12-07T12:26:19.119Z] ----------------------------------------------------------------------
+[debug] [2026-12-07T12:26:19.124Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\48561344857\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js firestore:databases:create (default) --location southamerica-east1 --project poukas-7b6fd --json
+[debug] [2026-12-07T12:26:19.124Z] CLI Version:   15.38.1
+[debug] [2026-12-07T12:26:19.124Z] Platform:      win32
+[debug] [2026-12-07T12:26:19.124Z] Node Version:  v24.15.0
+[debug] [2026-12-07T12:26:19.124Z] Detected Agent: codex_cli
+[debug] [2026-12-07T12:26:19.124Z] Time:          Mon Dec 07 2026 09:26:19 GMT-0300 (Horário Padrão de Brasília)
+[debug] [2026-12-07T12:26:19.125Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-07T12:26:20.998Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-07T12:26:20.998Z] > authorizing via signed-in user (lucas.filhotar@gmail.com)
+[debug] [2026-12-07T12:26:20.998Z] [iam] checking project poukas-7b6fd for permissions ["datastore.databases.create","firebase.projects.get"]
+[debug] [2026-12-07T12:26:21.007Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:26:21.007Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:26:21.008Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions [none]
+[debug] [2026-12-07T12:26:21.008Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions  x-goog-user-project=poukas-7b6fd
+[debug] [2026-12-07T12:26:21.008Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions {"permissions":["datastore.databases.create","firebase.projects.get"]}
+[debug] [2026-12-07T12:26:21.929Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions 200
+[debug] [2026-12-07T12:26:21.930Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions {"permissions":["datastore.databases.create","firebase.projects.get"]}
+[debug] [2026-12-07T12:26:21.930Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:26:21.930Z] Checked if tokens are valid: true, expires at: 1796649584812
+[debug] [2026-12-07T12:26:21.930Z] >>> [apiv2][query] POST https://firestore.googleapis.com/v1/projects/poukas-7b6fd/databases databaseId=%28default%29
+[debug] [2026-12-07T12:26:21.930Z] >>> [apiv2][body] POST https://firestore.googleapis.com/v1/projects/poukas-7b6fd/databases {"locationId":"southamerica-east1","type":"FIRESTORE_NATIVE","databaseEdition":"STANDARD","deleteProtectionState":"DELETE_PROTECTION_DISABLED","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED","firestoreDataAccessMode":"DATA_ACCESS_MODE_UNSPECIFIED","mongodbCompatibleDataAccessMode":"DATA_ACCESS_MODE_UNSPECIFIED"}
+[debug] [2026-12-07T12:26:22.460Z] <<< [apiv2][status] POST https://firestore.googleapis.com/v1/projects/poukas-7b6fd/databases 403
+[debug] [2026-12-07T12:26:22.460Z] <<< [apiv2][body] POST https://firestore.googleapis.com/v1/projects/poukas-7b6fd/databases {"error":{"code":403,"message":"Cloud Firestore API has not been used in project poukas-7b6fd before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=poukas-7b6fd then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.","status":"PERMISSION_DENIED","details":[{"@type":"type.googleapis.com/google.rpc.ErrorInfo","reason":"SERVICE_DISABLED","domain":"googleapis.com","metadata":{"containerInfo":"poukas-7b6fd","consumer":"projects/poukas-7b6fd","activationUrl":"https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=poukas-7b6fd","serviceTitle":"Cloud Firestore API","service":"firestore.googleapis.com"}},{"@type":"type.googleapis.com/google.rpc.LocalizedMessage","locale":"en-US","message":"Cloud Firestore API has not been used in project poukas-7b6fd before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=poukas-7b6fd then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."},{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Google developers console API activation","url":"https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=poukas-7b6fd"}]}]}}
+[error] 
+[error] Error: Request to https://firestore.googleapis.com/v1/projects/poukas-7b6fd/databases?databaseId=%28default%29 had HTTP Error: 403, Cloud Firestore API has not been used in project poukas-7b6fd before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=poukas-7b6fd then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.
+[debug] [2026-12-07T12:26:22.613Z] Error Context: {
+  "body": {
+    "error": {
+      "code": 403,
+      "message": "Cloud Firestore API has not been used in project poukas-7b6fd before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=poukas-7b6fd then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+      "status": "PERMISSION_DENIED",
+      "details": [
+        {
+          "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+          "reason": "SERVICE_DISABLED",
+          "domain": "googleapis.com",
+          "metadata": {
+            "containerInfo": "poukas-7b6fd",
+            "consumer": "projects/poukas-7b6fd",
+            "activationUrl": "https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=poukas-7b6fd",
+            "serviceTitle": "Cloud Firestore API",
+            "service": "firestore.googleapis.com"
+          }
+        },
+        {
+          "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+          "locale": "en-US",
+          "message": "Cloud Firestore API has not been used in project poukas-7b6fd before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=poukas-7b6fd then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+        },
+        {
+          "@type": "type.googleapis.com/google.rpc.Help",
+          "links": [
+            {
+              "description": "Google developers console API activation",
+              "url": "https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=poukas-7b6fd"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "response": {
+    "statusCode": 403
+  }
+}
+[debug] [2026-12-07T12:53:06.293Z] ----------------------------------------------------------------------
+[debug] [2026-12-07T12:53:06.301Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\48561344857\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js firestore:databases:create (default) --location southamerica-east1 --project poukas-7b6fd --json
+[debug] [2026-12-07T12:53:06.301Z] CLI Version:   15.38.1
+[debug] [2026-12-07T12:53:06.302Z] Platform:      win32
+[debug] [2026-12-07T12:53:06.302Z] Node Version:  v24.15.0
+[debug] [2026-12-07T12:53:06.302Z] Detected Agent: codex_cli
+[debug] [2026-12-07T12:53:06.302Z] Time:          Mon Dec 07 2026 09:53:06 GMT-0300 (Horário Padrão de Brasília)
+[debug] [2026-12-07T12:53:06.302Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-07T12:53:13.778Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-07T12:53:13.779Z] > authorizing via signed-in user (lucas.filhotar@gmail.com)
+[debug] [2026-12-07T12:53:13.779Z] [iam] checking project poukas-7b6fd for permissions ["datastore.databases.create","firebase.projects.get"]
+[debug] [2026-12-07T12:53:13.793Z] Checked if tokens are valid: false, expires at: 1796651540335
+[debug] [2026-12-07T12:53:13.793Z] Checked if tokens are valid: false, expires at: 1796651540335
+[debug] [2026-12-07T12:53:13.794Z] > refreshing access token with scopes: []
+[debug] [2026-12-07T12:53:13.796Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-07T12:53:13.796Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-07T12:53:14.035Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-12-07T12:53:14.035Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-07T12:53:14.083Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions [none]
+[debug] [2026-12-07T12:53:14.083Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions  x-goog-user-project=poukas-7b6fd
+[debug] [2026-12-07T12:53:14.083Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions {"permissions":["datastore.databases.create","firebase.projects.get"]}
+[debug] [2026-12-07T12:53:14.750Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions 200
+[debug] [2026-12-07T12:53:14.750Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions {"permissions":["datastore.databases.create","firebase.projects.get"]}
+[debug] [2026-12-07T12:53:14.751Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:53:14.751Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:53:14.751Z] >>> [apiv2][query] POST https://firestore.googleapis.com/v1/projects/poukas-7b6fd/databases databaseId=%28default%29
+[debug] [2026-12-07T12:53:14.751Z] >>> [apiv2][body] POST https://firestore.googleapis.com/v1/projects/poukas-7b6fd/databases {"locationId":"southamerica-east1","type":"FIRESTORE_NATIVE","databaseEdition":"STANDARD","deleteProtectionState":"DELETE_PROTECTION_DISABLED","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED","firestoreDataAccessMode":"DATA_ACCESS_MODE_UNSPECIFIED","mongodbCompatibleDataAccessMode":"DATA_ACCESS_MODE_UNSPECIFIED"}
+[debug] [2026-12-07T12:53:21.053Z] <<< [apiv2][status] POST https://firestore.googleapis.com/v1/projects/poukas-7b6fd/databases 200
+[debug] [2026-12-07T12:53:21.053Z] <<< [apiv2][body] POST https://firestore.googleapis.com/v1/projects/poukas-7b6fd/databases {"name":"projects/poukas-7b6fd/databases/(default)/operations/mQIoRDvl6qf7SCd22I692BAqMXRzYWUtYWNpcmVtYWh0dW9zEiIFEAaHg5AQBtja2MEICwo1Gg","metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.CreateDatabaseMetadata"},"done":true,"response":{"@type":"type.googleapis.com/google.firestore.admin.v1.Database","name":"projects/poukas-7b6fd/databases/(default)","uid":"d8bd8ed8-7627-48fb-a7ea-e53b44280299","createTime":"2026-12-07T12:53:21.012698Z","updateTime":"2026-12-07T12:53:21.012698Z","locationId":"southamerica-east1","type":"FIRESTORE_NATIVE","concurrencyMode":"PESSIMISTIC","versionRetentionPeriod":"3600s","earliestVersionTime":"2026-12-07T12:53:21.012698Z","appEngineIntegrationMode":"DISABLED","keyPrefix":"i","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED","deleteProtectionState":"DELETE_PROTECTION_DISABLED","databaseEdition":"STANDARD","freeTier":true,"realtimeUpdatesMode":"REALTIME_UPDATES_MODE_ENABLED","etag":"IK3BjK+rwZgDMNqHjK+rwZgD"}}
+[debug] [2026-12-07T12:53:21.057Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:53:21.057Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:53:21.058Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/poukas-7b6fd/databases/(default)/operations/mQIoRDvl6qf7SCd22I692BAqMXRzYWUtYWNpcmVtYWh0dW9zEiIFEAaHg5AQBtja2MEICwo1Gg [none]
+[debug] [2026-12-07T12:53:21.377Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/poukas-7b6fd/databases/(default)/operations/mQIoRDvl6qf7SCd22I692BAqMXRzYWUtYWNpcmVtYWh0dW9zEiIFEAaHg5AQBtja2MEICwo1Gg 200
+[debug] [2026-12-07T12:53:21.377Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/poukas-7b6fd/databases/(default)/operations/mQIoRDvl6qf7SCd22I692BAqMXRzYWUtYWNpcmVtYWh0dW9zEiIFEAaHg5AQBtja2MEICwo1Gg {"name":"projects/poukas-7b6fd/databases/(default)/operations/mQIoRDvl6qf7SCd22I692BAqMXRzYWUtYWNpcmVtYWh0dW9zEiIFEAaHg5AQBtja2MEICwo1Gg","metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.CreateDatabaseMetadata"},"done":true,"response":{"@type":"type.googleapis.com/google.firestore.admin.v1.Database","name":"projects/poukas-7b6fd/databases/(default)","uid":"d8bd8ed8-7627-48fb-a7ea-e53b44280299","createTime":"2026-12-07T12:53:21.012698Z","updateTime":"2026-12-07T12:53:21.012698Z","locationId":"southamerica-east1","type":"FIRESTORE_NATIVE","concurrencyMode":"PESSIMISTIC","versionRetentionPeriod":"3600s","earliestVersionTime":"2026-12-07T12:53:21.012698Z","appEngineIntegrationMode":"DISABLED","keyPrefix":"i","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED","deleteProtectionState":"DELETE_PROTECTION_DISABLED","databaseEdition":"STANDARD","freeTier":true,"realtimeUpdatesMode":"REALTIME_UPDATES_MODE_ENABLED","etag":"IKvRpa+rwZgDMNqHjK+rwZgD"}}
+[info] Successfully created projects/poukas-7b6fd/databases/(default)
+[info] Please be sure to configure Firebase rules in your Firebase config file for
+the new database. By default, created databases will have closed rules that
+block any incoming third-party traffic.
+[info] Your database may be viewed at https://console.firebase.google.com/project/poukas-7b6fd/firestore/databases/-default-/data
+[debug] [2026-12-07T12:53:36.245Z] ----------------------------------------------------------------------
+[debug] [2026-12-07T12:53:36.251Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\48561344857\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only firestore:rules --project poukas-7b6fd --non-interactive
+[debug] [2026-12-07T12:53:36.251Z] CLI Version:   15.38.1
+[debug] [2026-12-07T12:53:36.251Z] Platform:      win32
+[debug] [2026-12-07T12:53:36.251Z] Node Version:  v24.15.0
+[debug] [2026-12-07T12:53:36.251Z] Detected Agent: codex_cli
+[debug] [2026-12-07T12:53:36.251Z] Time:          Mon Dec 07 2026 09:53:36 GMT-0300 (Horário Padrão de Brasília)
+[debug] [2026-12-07T12:53:36.251Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-07T12:53:42.482Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-07T12:53:42.483Z] > authorizing via signed-in user (lucas.filhotar@gmail.com)
+[debug] [2026-12-07T12:53:42.483Z] [iam] checking project poukas-7b6fd for permissions ["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]
+[debug] [2026-12-07T12:53:42.501Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:53:42.501Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:53:42.502Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions [none]
+[debug] [2026-12-07T12:53:42.503Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions  x-goog-user-project=poukas-7b6fd
+[debug] [2026-12-07T12:53:42.503Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions {"permissions":["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]}
+[debug] [2026-12-07T12:53:43.511Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions 200
+[debug] [2026-12-07T12:53:43.511Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions {"permissions":["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]}
+[info] 
+[info] === Deploying to 'poukas-7b6fd'...
+[info] 
+[info] i  deploying firestore 
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[debug] [2026-12-07T12:53:43.522Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:53:43.522Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:53:43.523Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/poukas-7b6fd/services/firestore.googleapis.com [none]
+[debug] [2026-12-07T12:53:43.524Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/poukas-7b6fd/services/firestore.googleapis.com  x-goog-user-project=poukas-7b6fd
+[debug] [2026-12-07T12:53:44.720Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/poukas-7b6fd/services/firestore.googleapis.com 200
+[debug] [2026-12-07T12:53:44.722Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/poukas-7b6fd/services/firestore.googleapis.com [omitted]
+[info] +  firestore: required API firestore.googleapis.com is enabled 
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[debug] [2026-12-07T12:53:44.803Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:53:44.804Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:53:44.804Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/poukas-7b6fd/databases/(default) [none]
+[debug] [2026-12-07T12:53:45.203Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/poukas-7b6fd/databases/(default) 200
+[debug] [2026-12-07T12:53:45.204Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/poukas-7b6fd/databases/(default) {"name":"projects/poukas-7b6fd/databases/(default)","uid":"d8bd8ed8-7627-48fb-a7ea-e53b44280299","createTime":"2026-12-07T12:53:21.012698Z","updateTime":"2026-12-07T12:53:21.012698Z","locationId":"southamerica-east1","type":"FIRESTORE_NATIVE","concurrencyMode":"PESSIMISTIC","versionRetentionPeriod":"3600s","earliestVersionTime":"2026-12-07T12:53:21.012698Z","appEngineIntegrationMode":"DISABLED","keyPrefix":"i","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED","deleteProtectionState":"DELETE_PROTECTION_DISABLED","databaseEdition":"STANDARD","freeTier":true,"realtimeUpdatesMode":"REALTIME_UPDATES_MODE_ENABLED","etag":"INHM07qrwZgDMKr/sbGrwZgD"}
+[info] i  cloud.firestore: checking firestore.rules for compilation errors... 
+[debug] [2026-12-07T12:53:45.212Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:53:45.212Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:53:45.213Z] >>> [apiv2][query] POST https://firebaserules.googleapis.com/v1/projects/poukas-7b6fd:test [none]
+[debug] [2026-12-07T12:53:45.213Z] >>> [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/poukas-7b6fd:test [omitted]
+[debug] [2026-12-07T12:53:46.712Z] <<< [apiv2][status] POST https://firebaserules.googleapis.com/v1/projects/poukas-7b6fd:test 200
+[debug] [2026-12-07T12:53:46.713Z] <<< [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/poukas-7b6fd:test {}
+[info] +  cloud.firestore: rules file firestore.rules compiled successfully 
+[debug] [2026-12-07T12:53:46.718Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:53:46.718Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:53:46.719Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/poukas-7b6fd/releases pageSize=10&pageToken=
+[debug] [2026-12-07T12:53:47.766Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/poukas-7b6fd/releases 200
+[debug] [2026-12-07T12:53:47.767Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/poukas-7b6fd/releases {}
+[info] i  firestore: uploading rules firestore.rules... 
+[debug] [2026-12-07T12:53:47.771Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:53:47.772Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:53:47.773Z] >>> [apiv2][query] POST https://firebaserules.googleapis.com/v1/projects/poukas-7b6fd/rulesets [none]
+[debug] [2026-12-07T12:53:47.775Z] >>> [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/poukas-7b6fd/rulesets [omitted]
+[debug] [2026-12-07T12:53:48.341Z] <<< [apiv2][status] POST https://firebaserules.googleapis.com/v1/projects/poukas-7b6fd/rulesets 200
+[debug] [2026-12-07T12:53:48.341Z] <<< [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/poukas-7b6fd/rulesets {"name":"projects/poukas-7b6fd/rulesets/38e2c9ff-cb6c-414e-8067-6ad1b1078d96","source":{"files":[{"content":"rules_version = '2';\nservice cloud.firestore {\n  match /databases/{database}/documents {\n    function signedIn() {\n      return request.auth != null;\n    }\n\n    function staff() {\n      return signedIn()\n        && exists(/databases/$(database)/documents/users/$(request.auth.uid));\n    }\n\n    function master() {\n      return staff()\n        && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'mestre';\n    }\n\n    function validNewStudent() {\n      return request.resource.data.full_name is string\n        && request.resource.data.full_name.size() > 0\n        && request.resource.data.phone is string\n        && request.resource.data.due_day is int\n        && request.resource.data.due_day >= 1\n        && request.resource.data.due_day <= 31\n        && request.resource.data.status == 'ativo'\n        && request.resource.data.created_by == request.auth.uid\n        && request.resource.data.subscriptions is list\n        && request.resource.data.subscriptions.size() == 1\n        && request.resource.data.subscriptions[0].status == 'ativo'\n        && request.resource.data.subscriptions[0].invoices is list\n        && request.resource.data.subscriptions[0].invoices.size() == 1\n        && request.resource.data.subscriptions[0].invoices[0].status == 'pendente'\n        && request.resource.data.subscriptions[0].invoices[0].amount_due is number\n        && request.resource.data.subscriptions[0].invoices[0].amount_due > 0\n        && request.resource.data.subscriptions[0].invoices[0].payments is list\n        && request.resource.data.subscriptions[0].invoices[0].payments.size() == 0;\n    }\n\n    match /users/{uid} {\n      allow read: if signedIn() && request.auth.uid == uid;\n      allow write: if false;\n    }\n\n    match /modalities/{modalityId} {\n      allow read: if true;\n      allow create, update, delete: if master();\n    }\n\n    match /students/{studentId} {\n      allow read: if staff();\n      allow create: if staff() && validNewStudent();\n      allow update: if staff()\n        && request.resource.data.subscriptions == resource.data.subscriptions\n        && request.resource.data.student_modalities == resource.data.student_modalities;\n      allow delete: if master();\n    }\n\n    match /chargeClicks/{clickId} {\n      allow read: if staff();\n      allow create: if staff()\n        && request.resource.data.clicked_by == request.auth.uid\n        && request.resource.data.student_id is string\n        && request.resource.data.invoice_id is string\n        && request.resource.data.recipient is string;\n      allow update, delete: if false;\n    }\n\n    match /registrationRequests/{requestId} {\n      allow create: if request.resource.data.full_name is string\n        && request.resource.data.full_name.size() > 0\n        && request.resource.data.phone is string\n        && request.resource.data.due_day is int\n        && request.resource.data.due_day >= 1\n        && request.resource.data.due_day <= 31\n        && request.resource.data.modality_ids is list\n        && request.resource.data.status == 'pendente';\n      allow read, update, delete: if staff();\n    }\n  }\n}\n","name":"firestore.rules"}]},"createTime":"2026-12-07T12:53:48.260117Z","metadata":{"services":["cloud.firestore"]}}
+[debug] [2026-12-07T12:53:48.343Z] [rules] created ruleset projects/poukas-7b6fd/rulesets/38e2c9ff-cb6c-414e-8067-6ad1b1078d96
+[debug] [2026-12-07T12:53:48.346Z] [rules] releasing cloud.firestore with ruleset projects/poukas-7b6fd/rulesets/38e2c9ff-cb6c-414e-8067-6ad1b1078d96
+[debug] [2026-12-07T12:53:48.349Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:53:48.349Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:53:48.351Z] >>> [apiv2][query] PATCH https://firebaserules.googleapis.com/v1/projects/poukas-7b6fd/releases/cloud.firestore [none]
+[debug] [2026-12-07T12:53:48.351Z] >>> [apiv2][body] PATCH https://firebaserules.googleapis.com/v1/projects/poukas-7b6fd/releases/cloud.firestore {"release":{"name":"projects/poukas-7b6fd/releases/cloud.firestore","rulesetName":"projects/poukas-7b6fd/rulesets/38e2c9ff-cb6c-414e-8067-6ad1b1078d96"}}
+[debug] [2026-12-07T12:53:48.684Z] <<< [apiv2][status] PATCH https://firebaserules.googleapis.com/v1/projects/poukas-7b6fd/releases/cloud.firestore 404
+[debug] [2026-12-07T12:53:48.684Z] <<< [apiv2][body] PATCH https://firebaserules.googleapis.com/v1/projects/poukas-7b6fd/releases/cloud.firestore {"error":{"code":404,"message":"Requested entity was not found.","status":"NOT_FOUND"}}
+[debug] [2026-12-07T12:53:48.687Z] [rules] ruleset update failed, attempting to create instead
+[debug] [2026-12-07T12:53:48.688Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:53:48.688Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:53:48.689Z] >>> [apiv2][query] POST https://firebaserules.googleapis.com/v1/projects/poukas-7b6fd/releases [none]
+[debug] [2026-12-07T12:53:48.689Z] >>> [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/poukas-7b6fd/releases {"name":"projects/poukas-7b6fd/releases/cloud.firestore","rulesetName":"projects/poukas-7b6fd/rulesets/38e2c9ff-cb6c-414e-8067-6ad1b1078d96"}
+[debug] [2026-12-07T12:53:49.286Z] <<< [apiv2][status] POST https://firebaserules.googleapis.com/v1/projects/poukas-7b6fd/releases 200
+[debug] [2026-12-07T12:53:49.286Z] <<< [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/poukas-7b6fd/releases {"name":"projects/poukas-7b6fd/releases/cloud.firestore","rulesetName":"projects/poukas-7b6fd/rulesets/38e2c9ff-cb6c-414e-8067-6ad1b1078d96","createTime":"2026-12-07T12:53:49.206877Z","updateTime":"2026-12-07T12:53:49.206877Z"}
+[debug] [2026-12-07T12:53:49.286Z] [rules] created release projects/poukas-7b6fd/releases/cloud.firestore
+[info] +  firestore: released rules firestore.rules to cloud.firestore 
+[info] 
+[info] +  Deploy complete! 
+[info] 
+[info] Project Console: https://console.firebase.google.com/project/poukas-7b6fd/overview
+[debug] [2026-12-07T12:54:59.804Z] ----------------------------------------------------------------------
+[debug] [2026-12-07T12:54:59.810Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\48561344857\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only auth --project poukas-7b6fd --non-interactive
+[debug] [2026-12-07T12:54:59.810Z] CLI Version:   15.38.1
+[debug] [2026-12-07T12:54:59.810Z] Platform:      win32
+[debug] [2026-12-07T12:54:59.810Z] Node Version:  v24.15.0
+[debug] [2026-12-07T12:54:59.810Z] Detected Agent: codex_cli
+[debug] [2026-12-07T12:54:59.810Z] Time:          Mon Dec 07 2026 09:54:59 GMT-0300 (Horário Padrão de Brasília)
+[debug] [2026-12-07T12:54:59.810Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-07T12:55:03.239Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-07T12:55:03.239Z] > authorizing via signed-in user (lucas.filhotar@gmail.com)
+[debug] [2026-12-07T12:55:03.240Z] [iam] checking project poukas-7b6fd for permissions ["firebase.projects.get","firebase.projects.update","firebaseauth.configs.update"]
+[debug] [2026-12-07T12:55:03.258Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:55:03.258Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:55:03.261Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions [none]
+[debug] [2026-12-07T12:55:03.262Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions  x-goog-user-project=poukas-7b6fd
+[debug] [2026-12-07T12:55:03.262Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions {"permissions":["firebase.projects.get","firebase.projects.update","firebaseauth.configs.update"]}
+[debug] [2026-12-07T12:55:04.178Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions 200
+[debug] [2026-12-07T12:55:04.179Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions {"permissions":["firebase.projects.get","firebase.projects.update","firebaseauth.configs.update"]}
+[info] 
+[info] === Deploying to 'poukas-7b6fd'...
+[info] 
+[info] i  deploying auth 
+[debug] [2026-12-07T12:55:04.183Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:55:04.183Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:55:04.184Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/poukas-7b6fd:searchApps pageSize=100
+[debug] [2026-12-07T12:55:04.767Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/poukas-7b6fd:searchApps 200
+[debug] [2026-12-07T12:55:04.767Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/poukas-7b6fd:searchApps {"apps":[{"name":"projects/poukas-7b6fd/webApps/1:714563034020:web:c0dbb5829424747d8dbf31","displayName":"Poukas Team","platform":"WEB","appId":"1:714563034020:web:c0dbb5829424747d8dbf31","namespace":"NWFmMzI3MWMtYmY5NC00YTFhLWFkZTktMjAzNGUyMTdkYjdk","apiKeyId":"52d7d9a4-ad54-4b95-a73e-78cd3e48d88c","state":"ACTIVE","expireTime":"1970-01-01T00:00:00Z"}]}
+[info] Enabling auth providers: email/password...
+[debug] [2026-12-07T12:55:04.768Z] [provision] Starting Firebase app provisioning...
+[debug] [2026-12-07T12:55:04.768Z] [provision] Request: {
+  "appNamespace": "1:714563034020:web:c0dbb5829424747d8dbf31",
+  "parent": "projects/poukas-7b6fd",
+  "firebaseAuthInput": {
+    "emailAuthProviderMode": "PROVIDER_ENABLED"
+  },
+  "webInput": {}
+}
+[debug] [2026-12-07T12:55:04.768Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:55:04.768Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:55:04.769Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1alpha/firebase:provisionFirebaseApp [none]
+[debug] [2026-12-07T12:55:04.769Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1alpha/firebase:provisionFirebaseApp {"appNamespace":"1:714563034020:web:c0dbb5829424747d8dbf31","parent":"projects/poukas-7b6fd","firebaseAuthInput":{"emailAuthProviderMode":"PROVIDER_ENABLED"},"webInput":{}}
+[debug] [2026-12-07T12:55:06.356Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1alpha/firebase:provisionFirebaseApp 200
+[debug] [2026-12-07T12:55:06.358Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1alpha/firebase:provisionFirebaseApp {"name":"operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh"}
+[debug] [2026-12-07T12:55:06.359Z] [provision] Operation started: operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh
+[debug] [2026-12-07T12:55:06.360Z] [provision] Polling for operation completion...
+[debug] [2026-12-07T12:55:06.367Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:55:06.369Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:55:06.371Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh [none]
+[debug] [2026-12-07T12:55:06.952Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh 200
+[debug] [2026-12-07T12:55:06.953Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh {"name":"operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh"}
+[debug] [2026-12-07T12:55:07.171Z] [Provision Firebase App Poller] Retrying task index 0
+[debug] [2026-12-07T12:55:07.173Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:55:07.175Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:55:07.176Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh [none]
+[debug] [2026-12-07T12:55:07.798Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh 200
+[debug] [2026-12-07T12:55:07.799Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh {"name":"operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh"}
+[debug] [2026-12-07T12:55:08.215Z] [Provision Firebase App Poller] Retrying task index 0
+[debug] [2026-12-07T12:55:08.216Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:55:08.216Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:55:08.217Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh [none]
+[debug] [2026-12-07T12:55:08.798Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh 200
+[debug] [2026-12-07T12:55:08.800Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh {"name":"operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh"}
+[debug] [2026-12-07T12:55:09.613Z] [Provision Firebase App Poller] Retrying task index 0
+[debug] [2026-12-07T12:55:09.614Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:55:09.614Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:55:09.615Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh [none]
+[debug] [2026-12-07T12:55:10.199Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh 200
+[debug] [2026-12-07T12:55:10.200Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh {"name":"operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh"}
+[debug] [2026-12-07T12:55:11.806Z] [Provision Firebase App Poller] Retrying task index 0
+[debug] [2026-12-07T12:55:11.809Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:55:11.812Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:55:11.814Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh [none]
+[debug] [2026-12-07T12:55:12.429Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh 200
+[debug] [2026-12-07T12:55:12.430Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh {"name":"operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh"}
+[debug] [2026-12-07T12:55:15.638Z] [Provision Firebase App Poller] Retrying task index 0
+[debug] [2026-12-07T12:55:15.638Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:55:15.638Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:55:15.638Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh [none]
+[debug] [2026-12-07T12:55:16.204Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh 200
+[debug] [2026-12-07T12:55:16.204Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh {"name":"operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh"}
+[debug] [2026-12-07T12:55:21.219Z] [Provision Firebase App Poller] Retrying task index 0
+[debug] [2026-12-07T12:55:21.221Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:55:21.221Z] Checked if tokens are valid: true, expires at: 1796651593035
+[debug] [2026-12-07T12:55:21.222Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh [none]
+[debug] [2026-12-07T12:55:21.859Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh 200
+[debug] [2026-12-07T12:55:21.860Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh {"name":"operations/workflows/MWM5YTZlZDgtMGY4Mi00Zjc2LWFkNzYtOWQxMTMyOTA4ZWFh","done":true,"response":{"@type":"type.googleapis.com/google.firebase.service.v1alpha.ProvisionFirebaseAppResponse","configMimeType":"application/json","configData":"ewogICJ2ZXJzaW9uIjogIjIiLAogICJwcm9qZWN0TnVtYmVyIjogIjcxNDU2MzAzNDAyMCIsCiAgInByb2plY3RJZCI6ICJwb3VrYXMtN2I2ZmQiLAogICJhcHBJZCI6ICIxOjcxNDU2MzAzNDAyMDp3ZWI6YzBkYmI1ODI5NDI0NzQ3ZDhkYmYzMSIsCiAgInJlYWx0aW1lRGF0YWJhc2VJbnN0YW5jZVVyaSI6ICIiLAogICJyZWFsdGltZURhdGFiYXNlVXJsIjogIiIsCiAgInN0b3JhZ2VCdWNrZXQiOiAicG91a2FzLTdiNmZkLmZpcmViYXNlc3RvcmFnZS5hcHAiLAogICJsb2NhdGlvbklkIjogIiIsCiAgImFwaUtleSI6ICJBSXphU3lBWHNPaFFBdDNpM25ZR25RbnJuWXYtZHBOZUctN3gtSVEiLAogICJhdXRoRG9tYWluIjogInBvdWthcy03YjZmZC5maXJlYmFzZWFwcC5jb20iLAogICJtZXNzYWdpbmdTZW5kZXJJZCI6ICI3MTQ1NjMwMzQwMjAiLAogICJtZWFzdXJlbWVudElkIjogIkctNjVYWEhNTVpSWCIsCiAgInJlY2FwdGNoYVNpdGVLZXkiOiAiIgp9","appResource":"projects/poukas-7b6fd/apps/1:714563034020:web:c0dbb5829424747d8dbf31"}}
+[debug] [2026-12-07T12:55:21.863Z] [provision] Firebase app provisioning completed successfully
+[info] +  Auth providers enabled: email/password 
+[info] 
+[info] +  Deploy complete! 
+[info] 
+[info] Project Console: https://console.firebase.google.com/project/poukas-7b6fd/overview
+[debug] [2026-12-07T13:02:34.337Z] ----------------------------------------------------------------------
+[debug] [2026-12-07T13:02:34.342Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\48561344857\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js hosting:channel:list --project poukas-7b6fd --json
+[debug] [2026-12-07T13:02:34.342Z] CLI Version:   15.38.1
+[debug] [2026-12-07T13:02:34.342Z] Platform:      win32
+[debug] [2026-12-07T13:02:34.342Z] Node Version:  v24.15.0
+[debug] [2026-12-07T13:02:34.343Z] Detected Agent: codex_cli
+[debug] [2026-12-07T13:02:34.343Z] Time:          Mon Dec 07 2026 10:02:34 GMT-0300 (Horário Padrão de Brasília)
+[debug] [2026-12-07T13:02:34.343Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-07T13:02:34.487Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-07T13:02:34.487Z] > authorizing via signed-in user (lucas.filhotar@gmail.com)
+[debug] [2026-12-07T13:02:34.487Z] [iam] checking project poukas-7b6fd for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-12-07T13:02:34.495Z] Checked if tokens are valid: false, expires at: 1796651761861
+[debug] [2026-12-07T13:02:34.495Z] Checked if tokens are valid: false, expires at: 1796651761861
+[debug] [2026-12-07T13:02:34.495Z] > refreshing access token with scopes: []
+[debug] [2026-12-07T13:02:34.497Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-07T13:02:34.497Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-07T13:02:34.775Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-12-07T13:02:34.775Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-07T13:02:34.813Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions [none]
+[debug] [2026-12-07T13:02:34.813Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions  x-goog-user-project=poukas-7b6fd
+[debug] [2026-12-07T13:02:34.813Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-12-07T13:02:35.949Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions 200
+[debug] [2026-12-07T13:02:35.949Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/poukas-7b6fd:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-12-07T13:02:35.952Z] Checked if tokens are valid: true, expires at: 1796652153775
+[debug] [2026-12-07T13:02:35.952Z] Checked if tokens are valid: true, expires at: 1796652153775
+[debug] [2026-12-07T13:02:35.952Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/poukas-7b6fd [none]
+[debug] [2026-12-07T13:02:36.464Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/poukas-7b6fd 200
+[debug] [2026-12-07T13:02:36.464Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/poukas-7b6fd {"projectId":"poukas-7b6fd","projectNumber":"714563034020","displayName":"poukas","name":"projects/poukas-7b6fd","resources":{"hostingSite":"poukas-7b6fd"},"state":"ACTIVE","labels":{"firebase":"enabled"},"etag":"1_bf82e743-df6a-46a0-92b5-b5883b986eb3"}
+[debug] [2026-12-07T13:02:36.465Z] Checked if tokens are valid: true, expires at: 1796652153775
+[debug] [2026-12-07T13:02:36.465Z] Checked if tokens are valid: true, expires at: 1796652153775
+[debug] [2026-12-07T13:02:36.466Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/poukas-7b6fd/sites/poukas-7b6fd/channels pageToken=&pageSize=10
+[debug] [2026-12-07T13:02:37.796Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/poukas-7b6fd/sites/poukas-7b6fd/channels 200
+[debug] [2026-12-07T13:02:37.796Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/poukas-7b6fd/sites/poukas-7b6fd/channels {"channels":[{"name":"projects/poukas-7b6fd/sites/poukas-7b6fd/channels/live","url":"https://poukas-7b6fd.web.app","createTime":"2026-12-07T12:08:47.764615216Z","updateTime":"2026-12-07T12:08:47.764615216Z","retainedReleaseCount":2147483647}]}
+[info] 
+[info] Channels for site poukas-7b6fd
+[info] 
+[info] ┌────────────┬─────────────────────┬──────────────────────────────┬─────────────┐
+│ Channel ID │ Last Release Time   │ URL                          │ Expire Time │
+├────────────┼─────────────────────┼──────────────────────────────┼─────────────┤
+│ live       │ 2026-12-07 09:08:47 │ https://poukas-7b6fd.web.app │ never       │
+└────────────┴─────────────────────┴──────────────────────────────┴─────────────┘

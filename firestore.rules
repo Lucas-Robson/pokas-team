@@ -1,0 +1,80 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function staff() {
+      return signedIn()
+        && exists(/databases/$(database)/documents/users/$(request.auth.uid));
+    }
+
+    function master() {
+      return staff()
+        && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'mestre';
+    }
+
+    function validNewStudent() {
+      return request.resource.data.full_name is string
+        && request.resource.data.full_name.size() > 0
+        && request.resource.data.phone is string
+        && request.resource.data.due_day is int
+        && request.resource.data.due_day >= 1
+        && request.resource.data.due_day <= 31
+        && request.resource.data.status == 'ativo'
+        && request.resource.data.created_by == request.auth.uid
+        && request.resource.data.subscriptions is list
+        && request.resource.data.subscriptions.size() == 1
+        && request.resource.data.subscriptions[0].status == 'ativo'
+        && request.resource.data.subscriptions[0].invoices is list
+        && request.resource.data.subscriptions[0].invoices.size() == 1
+        && request.resource.data.subscriptions[0].invoices[0].status == 'pendente'
+        && request.resource.data.subscriptions[0].invoices[0].amount_due is number
+        && request.resource.data.subscriptions[0].invoices[0].amount_due > 0
+        && request.resource.data.subscriptions[0].invoices[0].payments is list
+        && request.resource.data.subscriptions[0].invoices[0].payments.size() == 0;
+    }
+
+    match /users/{uid} {
+      allow read: if signedIn() && request.auth.uid == uid;
+      allow write: if false;
+    }
+
+    match /modalities/{modalityId} {
+      allow read: if true;
+      allow create, update, delete: if master();
+    }
+
+    match /students/{studentId} {
+      allow read: if staff();
+      allow create: if staff() && validNewStudent();
+      allow update: if staff()
+        && request.resource.data.subscriptions == resource.data.subscriptions
+        && request.resource.data.student_modalities == resource.data.student_modalities;
+      allow delete: if master();
+    }
+
+    match /chargeClicks/{clickId} {
+      allow read: if staff();
+      allow create: if staff()
+        && request.resource.data.clicked_by == request.auth.uid
+        && request.resource.data.student_id is string
+        && request.resource.data.invoice_id is string
+        && request.resource.data.recipient is string;
+      allow update, delete: if false;
+    }
+
+    match /registrationRequests/{requestId} {
+      allow create: if request.resource.data.full_name is string
+        && request.resource.data.full_name.size() > 0
+        && request.resource.data.phone is string
+        && request.resource.data.due_day is int
+        && request.resource.data.due_day >= 1
+        && request.resource.data.due_day <= 31
+        && request.resource.data.modality_ids is list
+        && request.resource.data.status == 'pendente';
+      allow read, update, delete: if staff();
+    }
+  }
+}
